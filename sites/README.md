@@ -4,11 +4,11 @@
 
 | 파일 | 주제 |
 |------|------|
-| [ai-ml.md](ai-ml.md) | AI·머신러닝 서비스 및 클라우드 ML |
+| [ai-ml.md](ai-ml.md) | AI/ML 클라우드·모델 서비스 |
 | [blockchain.md](blockchain.md) | 블록체인·지갑·거래소·NFT·탐색기 |
 | [blogs.md](blogs.md) | 기술·개인·사업자 블로그 |
 | [life.md](life.md) | 쇼핑·여행·커뮤니티·여가 |
-| [platforms.md](platforms.md) | 앱·클라우드·게임·그로스·운영 SaaS |
+| [platforms.md](platforms.md) | 제품용 B2B 플랫폼·인프라·그로스 |
 | [research.md](research.md) | 논문·학술 DB·연구 도구 |
-| [tech.md](tech.md) | 프로그래밍 학습·언어·개발 도구 |
-| [utilities.md](utilities.md) | 온라인 유틸리티·편집·조회 도구 |
+| [tech.md](tech.md) | 언어·런타임·학습·기술 미디어 |
+| [utilities.md](utilities.md) | 개인용 웹·데스크톱 유틸 |

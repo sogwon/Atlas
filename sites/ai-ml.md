@@ -1,6 +1,6 @@
 # AI·머신러닝 사이트
 
-AI, 머신러닝 학습 및 개발 플랫폼 링크 모음.
+AI/ML 클라우드·모델 서비스 및 개발 도구 링크 모음. (학습·강의·논문은 articles/ai-ml.md)
 
 ## 주요 AI 서비스
 
@@ -21,6 +21,7 @@ AI, 머신러닝 학습 및 개발 플랫폼 링크 모음.
 * [GitHub Copilot](https://github.com/features/copilot) — 코드 완성·에이전트
 * [Cursor](https://cursor.com/) — AI 코드 에디터
 * [Google AI Studio](https://aistudio.google.com/) — Gemini 프로토타이핑·API
+* [Google Colab](https://colab.research.google.com/) — 브라우저 ML 실습 환경
 * [Replit Agent](https://replit.com/) — AI 코딩·배포
 * [Tabnine](https://www.tabnine.com/) — AI 코드 완성
 
