@@ -7,28 +7,18 @@
 * [2025 중소기업 CEO 단골 맛집](https://www.linkedin.com/posts/akaryan_2025-%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85-CEO-%EB%8B%A8%EA%B3%A8-%EB%A7%9B%EC%A7%91-ugcPost-7361597185928458242-29sB/)
 * [MK World 맛집 리스트](https://m.blog.naver.com/PostView.nhn?blogId=miaka01&logNo=220697409176)
 * [가성비 '반슐랭' 다이닝 두 곳 방문기](https://www.clien.net/service/board/use/15484230)
-* [곰포차](https://place.map.kakao.com/20084417) — 서초
-* [꿉당](https://place.map.kakao.com/1407082787) — 잠원
-* [난지당](https://place.map.kakao.com/25978142) — 도곡
 * [대한민국 제과명장 14명 총정리](https://conynbrown.tistory.com/m/213)
-* [뜻한바](http://naver.me/GT7WxB4z)
 * [랭돈 · 역삼 냉동삼겹살](https://m.blog.naver.com/PostView.nhn?blogId=sielle83&logNo=221211727993)
 * [러시아케익 · 광희동](https://www.clien.net/service/board/park/15790570)
 * [로바타유리](https://www.instagram.com/explore/tags/%EB%A1%9C%EB%B0%94%ED%83%80%EC%9C%A0%EB%A6%AC/) — 삼성
 * [부산 돼지국밥 맛집들](http://m.todayhumor.co.kr/view.php?table=bestofbest&no=433451&page=1)
-* [삼학도](https://place.map.kakao.com/8386843) — 서초
 * [석계역 한입 삼겹살 도시락](https://youtube.com/shorts/VrpoTGvE0CU?feature=share)
 * [송도 스시이치](https://www.youtube.com/watch?v=tnPqXCvhCfo)
 * [솥뚜껑 오리주물럭](https://www.youtube.com/watch?v=cyA1YtApkVA)
-* [스터번](http://naver.me/5SWayD48) — 강남
-* [신사호프](https://place.map.kakao.com/1522181114) — 잠원
 * [심야식당 맛집지도](https://blog.bccard.com/747)
 * [아웃백 부활](https://www.clien.net/service/board/lecture/15707560)
-* [온달집 본점](https://place.map.kakao.com/251456396) — 신사
 * [우가 · 청담 소고기](https://m.blog.naver.com/PostView.nhn?blogId=ujin9029&logNo=221210480965)
-* [우작설렁탕](https://place.map.kakao.com/8025479) — 서초
 * [을지다방 · 을지로3가](https://www.clien.net/service/board/park/16154747)
-* [이박사의신동막걸리](https://store.naver.com/restaurants/detail?id=12060573) — 네이버 플레이스
 * [정용진 로드 강원](http://naver.me/5SgUqicj) — 맛집 지도
 * [정용진 로드 경기1](http://naver.me/F10RdYT3) — 맛집 지도
 * [정용진 로드 경기2](http://naver.me/5c5Z0MdD) — 맛집 지도
