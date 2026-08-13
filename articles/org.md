@@ -45,7 +45,31 @@
 ## 커리어
 
 * [이직을 고민 중인 분들이 꼭 알았으면 하는 것들 (LinkedIn 시리즈)](https://lnkd.in/eq7WMTNX)
+* [나는 무조건 이직한다](https://lnkd.in/eaNg2NgZ)
+* [이직, 연봉협상까지 끝나야 끝난다](https://lnkd.in/eV3SFPSU)
+* [인터뷰의 주인공은 지원자가 아니다](https://lnkd.in/egXztr77)
+* [당신이 인터뷰에 실패하는 진짜 이유](https://lnkd.in/ezpzV88i)
+* [최근 이직 성공하신 분들의 공통 질문 5가지](https://lnkd.in/ecpvRJh6)
+* [이직 비법을 묻는 당신이 먼저 알았으면 하는 10가지](https://lnkd.in/eryFQixv)
+* [자기소개법](https://lnkd.in/eYpixEuj)
+* [승진도 퇴사도 애매한 12~18년차를 위한 변화](https://lnkd.in/e_Gn3hTr)
+* [이력 안 맞아도 뽑을 수밖에 없는 지원자의 공통점 10가지](https://lnkd.in/eE2FJVQS)
 * [회사에서 쌓이는 분노에 대한 네 가지 처방](http://media.daum.net/life/health/wellness/newsview?newsId=20130130103517165)
+
+## 투자·경제
+
+* [선대인경제연구소 정기보고서](http://www.sdinomics.com/periodic/subscribe_list.php)
+* [ETF 수수료 총정리](https://gongdoo.tistory.com/555)
+* [ETF 수수료 2021년판](https://gongdoo.tistory.com/584)
+* [TIGER 미국채10년선물](https://webruden.tistory.com/250)
+* [ETF 수수료 0.001% 시대](https://news.joins.com/article/23983801)
+* [노정석, 사업은 이렇게 하는 겁니다 (YouTube)](https://youtu.be/gW6WTuaKp6g)
+* [뉴욕주민의 진짜 미국식 주식투자 (도서)](http://www.yes24.com/Product/Goods/97281998)
+* [내부회계관리제도 주요 용어 정리 (RCM, ITGC 등)](https://ong75.tistory.com/58)
+* [지너스소프트 번개트레이더](http://www.ginussoft.com/home/index.html)
+* [주식 자동매매 블로그](https://autostock.tistory.com/)
+* [선대인 추천 주식 시트](https://docs.google.com/spreadsheets/d/19zIlrubNYEZp_ZXxtRcezKYdA-of3Taqn8-TKQsJAp4/edit)
+* [CEO를 감동시키는 문서작성의 비밀](https://play.google.com/store/books/details?id=HGqxAwAAQBAJ)
 
 ## 개발 문화
 

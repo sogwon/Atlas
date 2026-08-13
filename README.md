@@ -14,5 +14,5 @@ A curated collection of IT links and resources I've personally found helpful ove
 ## 규칙
 
 - 파일 상단에 한 줄 소개를 두고, 하위 섹션에는 소개 문단을 두지 않습니다.
-- 사이트·링크는 블릿 하나당 한 줄입니다.
+- 사이트는 `* [사이트 제목](URI) — 사이트의 헤드라인 카피` 형식, 블릿 하나당 한 줄입니다.
 - 서비스가 종료되면 목록에서 제거합니다.

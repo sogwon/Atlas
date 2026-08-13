@@ -4,98 +4,99 @@
 
 ## 네트워크·체인
 
-* https://ethereum.org/ — Ethereum
-* https://solana.com/ — Solana
-* https://polygon.technology/ — Polygon
-* https://arbitrum.io/ — Arbitrum (Ethereum L2)
-* https://www.optimism.io/ — Optimism (Ethereum L2)
-* https://base.org/ — Base (Coinbase L2)
-* https://hyperledger.org/ — 엔터프라이즈 블록체인
+* [Ethereum](https://ethereum.org/) — The home of digital civilization
+* [Solana](https://solana.com/) — Powerful for developers. Fast for everyone.
+* [Polygon](https://polygon.technology/) — The Value Layer of the Internet
+* [Arbitrum](https://arbitrum.io/) — The most used Ethereum L2
+* [Optimism](https://www.optimism.io/) — The Superchain
+* [Base](https://base.org/) — A Coinbase L2 to bring a million builders and a billion users onchain
+* [Hyperledger](https://hyperledger.org/) — Enterprise-grade blockchain technologies
 
 ## 개발 플랫폼·인프라
 
-* https://www.alchemy.com/ — 노드·개발자 플랫폼
-* https://www.infura.io/ — 이더리움 API·인프라
-* https://www.quicknode.com/ — 멀티체인 노드
-* https://chain.link/ — 오라클 네트워크
-* https://soliditylang.org/ — Solidity
-* https://remix.ethereum.org/ — 솔리디티 IDE
-* https://hardhat.org/ — 이더리움 개발 환경
-* https://foundry.sh/ — Foundry (Solidity 툴체인)
-* https://luniverse.io/ — 국내 블록체인 플랫폼
-* https://www.blocko.io/ — Managed Service Blockchain
-* https://blocksdk.com/ — 컨트랙트·블록체인 API
-* https://portto.com/ — Blocto (지갑·dApp)
-* https://mirror.xyz/ — 온체인 퍼블리싱
-* https://dexlab.space/ — Solana 토큰·런치패드·DEX
+* [Alchemy](https://www.alchemy.com/) — The complete web3 development platform
+* [Infura](https://www.infura.io/) — Web3 development platform
+* [QuickNode](https://www.quicknode.com/) — The blockchain development platform
+* [Chainlink](https://chain.link/) — The industry-standard Web3 services platform
+* [Solidity](https://soliditylang.org/) — A statically-typed, contract-oriented, high-level language
+* [Remix IDE](https://remix.ethereum.org/) — Develop, deploy and administer smart contracts
+* [Hardhat](https://hardhat.org/) — Ethereum development environment for professionals
+* [Foundry](https://foundry.sh/) — Blazing fast, portable and modular toolkit for Ethereum application development
+* [Nodit](https://luniverse.io/) — Enterprise-grade Web3 infrastructure platform across 50+ chains
+* [블로코](https://www.blocko.io/) — 블록체인 전문 MSP 기업
+* [BLOCKSDK](https://blocksdk.com/) — 개발 솔루션 & 템플릿 마켓플레이스
+* [Mirror](https://mirror.xyz/) — Onchain publishing
+* [DexLab](https://dexlab.space/) — The Playground of Solana's Meme Creators
+* [Mirror World](https://mirrorworld.fun/) — All-in-one application development platform for blockchain apps
+* [Xsolla Mall](https://x.la/) — A global marketplace for in-game currencies and content
 
 ## 지갑 서비스
 
-* https://metamask.io/ — EVM 지갑
-* https://phantom.app/ — Solana 지갑
-* https://rainbow.me/ — Ethereum 지갑
-* https://www.coinbase.com/wallet — Coinbase Wallet
-* https://trustwallet.com/ — 멀티체인 지갑
-* https://www.ledger.com/ — 하드웨어 지갑
-* https://walletconnect.com/ — 지갑 연결 프로토콜
-* https://safe.global/ — Safe (멀티시그, 구 Gnosis Safe)
-* https://web3auth.io/ — Web3Auth (구 Torus)
-* https://venly.io/ — 지갑·NFT 툴
-* https://www.hexlant.com/ — 옥텟 월렛 (국내)
+* [MetaMask](https://metamask.io/) — A crypto wallet & gateway to blockchain apps
+* [Phantom](https://phantom.app/) — The friendly crypto wallet
+* [Rainbow](https://rainbow.me/) — The fun Ethereum wallet that puts NFTs at the center
+* [Coinbase Wallet](https://www.coinbase.com/wallet) — Your key to the world of crypto
+* [Trust Wallet](https://trustwallet.com/) — The most trusted & secure crypto wallet
+* [Ledger](https://www.ledger.com/) — The most trusted hardware wallet
+* [WalletConnect](https://walletconnect.com/) — The UX of web3
+* [Safe](https://safe.global/) — The most trusted decentralized custody protocol and collective asset management platform
+* [Web3Auth](https://web3auth.io/) — Plug-and-play auth infrastructure for Web3
+* [Venly](https://venly.io/) — Build blockchain products that scale
+* [Hexlant](https://www.hexlant.com/) — Unlock Your Blockchain Journey!
 
 ## 코인 거래소
 
-* https://binance.com/
-* https://www.coinbase.com/
-* https://www.kraken.com/
-* https://www.okx.com/
-* https://www.upbit.com/ — 업비트
-* https://www.bithumb.com/ — 빗썸
-* https://www.blockchain.com/
+* [Binance](https://binance.com/) — Buy, trade, and hold 600+ cryptocurrencies on Binance
+* [Coinbase](https://www.coinbase.com/) — The easiest place to buy and sell cryptocurrency
+* [Kraken](https://www.kraken.com/) — Crypto trading for everyone
+* [OKX](https://www.okx.com/) — Buy Bitcoin and cryptos with confidence
+* [Upbit](https://www.upbit.com/) — 가장 신뢰받는 디지털 자산 거래소
+* [Bithumb](https://www.bithumb.com/) — 디지털 자산 거래소 빗썸
+* [Blockchain.com](https://www.blockchain.com/) — The most trusted crypto company
 
 ## DeFi
 
-* https://uniswap.org/ — DEX
-* https://aave.com/ — 대출·유동성
-* https://defillama.com/ — DeFi TVL·분석
+* [Uniswap](https://uniswap.org/) — Swap, earn, and build on the leading decentralized crypto trading protocol
+* [Aave](https://aave.com/) — Open source liquidity protocol
+* [DefiLlama](https://defillama.com/) — DeFi TVL aggregator
 
 ## NFT 마켓플레이스
 
-* https://opensea.io/
-* https://blur.io/ — Blur
-* https://magiceden.io/ — Magic Eden (Solana)
-* https://rarible.com/
-* https://superrare.com/
-* https://nbatopshot.com/
-* https://mintable.app/
-* https://thetadrop.com/
-* https://solsea.io/ — Solana
-* https://www.binance.com/en/nft/home
-* https://playdapp.com/ — Ethereum & Polygon
-* https://nft.korbit.co.kr/
-* https://www.upbit.com/nft
-* https://pala.world/
-* https://dooverse.io/
+* [OpenSea](https://opensea.io/) — The world’s largest NFT marketplace
+* [Blur](https://blur.io/) — The NFT marketplace for pro traders
+* [Magic Eden](https://magiceden.io/) — The home of NFT trading
+* [Rarible](https://rarible.com/) — The fastest multichain NFT marketplace with rewards
+* [SuperRare](https://superrare.com/) — Digital and Physical Art Marketplace
+* [NBA Top Shot](https://nbatopshot.com/) — Own the best moments from NBA history
+* [Nifty Gateway](https://niftygateway.com/) — The premier marketplace for NFTs
+* [ThetaDrop](https://thetadrop.com/) — NFT marketplace by Theta Network
+* [SolSea](https://solsea.io/) — NFT marketplace on Solana
+* [Binance NFT](https://www.binance.com/en/nft/home) — Binance NFT marketplace
+* [PlayDapp](https://playdapp.com/) — Your gateway to Web3 games and NFTs
+* [Korbit NFT](https://nft.korbit.co.kr/) — 대한민국 최초의 NFT 마켓플레이스
+* [업비트 NFT](https://www.upbit.com/nft) — NFT 거래도 업비트에서
+* [Dooverse](https://dooverse.io/) — Web3 entertainment universe
+* [Archive by MBC](https://archivebymbc.com/) — MBC NFT
 
 ## 게임 플랫폼
 
-* https://playdapp.io/ — 블록체인 게임
+* [PlayDapp](https://playdapp.io/) — Web3-based service that everyone can enjoy
 
 ## 커뮤니티·펀딩
 
-* https://juicebox.money/ — 커뮤니티 펀딩
-* https://www.mybias.me/ — 창작자 소셜 NFT
-* https://frognationdao.com/ — DAO
+* [Juicebox](https://juicebox.money/) — Fund your thing
 
 ## KYC 서비스
 
-* https://argoskyc.com/ — KYC·AML 신원 확인
+* [ARGOS Identity](https://argoskyc.com/) — The AI Workforce for Identity.
 
 ## 탐색·데이터
 
-* https://etherscan.io/ — Ethereum 탐색기
-* https://solscan.io/ — Solana 탐색기
-* https://bscscan.com/ — BNB Chain 탐색기
-* https://coinmarketcap.com/ — 시세·시가총액
-* https://www.coingecko.com/ — 시세·시가총액
-* https://dappradar.com/ — dApp·NFT·게임 트래커
+* [Etherscan](https://etherscan.io/) — The Ethereum Blockchain Explorer
+* [Solscan](https://solscan.io/) — Solana Explorer
+* [BscScan](https://bscscan.com/) — BNB Smart Chain Explorer
+* [CoinMarketCap](https://coinmarketcap.com/) — Cryptocurrency Prices, Charts And Market Capitalizations
+* [CoinGecko](https://www.coingecko.com/) — Cryptocurrency Prices & Market Capitalization
+* [DappRadar](https://dappradar.com/) — The world’s Dapp store
+* [SellerX](https://elevatebrands.com/) — Brands today. Icons tomorrow.
+* [SNKRZ](https://www.thesnkrz.com/) — The next generation Web3 fitness metaverse platform

@@ -4,69 +4,69 @@
 
 ## 일반
 
-* https://explainshell.com/ — 셸 명령 해설
-* https://curl.se/
-* https://www.notion.so/
-* https://jsonformatter.org/
+* [explainshell](https://explainshell.com/) — Match command-line arguments to their help text
+* [curl](https://curl.se/) — command line tool and library for transferring data with URLs
+* [Notion](https://www.notion.so/) — The AI workspace that works for you
+* [JSON Formatter](https://jsonformatter.org/) — JSON Formatter
 
 ## 텍스트
 
-* http://cupcakeipsum.com/ — 더미 텍스트 생성기
-* https://stackedit.io/app — 마크다운 웹 에디터
-* https://overleaf.com/ — 온라인 LaTeX 에디터
-* https://regexr.com/ — 정규식 테스트
-* https://pressbooks.com/ — 책 제작 플랫폼
-* https://sodapdf.com/split-pdf/ — PDF 병합·분할
-* https://smallpdf.com/kr/merge-pdf
-* https://carbon.now.sh/ — 코드 스크린샷
+* [Cupcake Ipsum](http://cupcakeipsum.com/) — Sugar-coated Lorem Ipsum Generator
+* [StackEdit](https://stackedit.io/app) — Free, open-source, full-featured Markdown editor
+* [Overleaf](https://overleaf.com/) — The collaborative, online LaTeX editor that anyone can use
+* [RegExr](https://regexr.com/) — Learn, build, & test Regular Expressions
+* [Pressbooks](https://pressbooks.com/) — Discover User-Friendly Digital Publishing
+* [Soda PDF](https://sodapdf.com/split-pdf/) — Split PDF online
+* [Smallpdf](https://smallpdf.com/kr/merge-pdf) — 무료로 인터넷에서 PDF 파일 병합하기
+* [Carbon](https://carbon.now.sh/) — Create and share beautiful images of your source code
 
 ## 이미지
 
-* https://miricanvas.com/ — 무료 디자인 툴
-* https://www.figma.com/
-* https://www.canva.com/
-* https://excalidraw.com/ — 화이트보드·다이어그램
-* https://iconmonstr.com/ — 무료 아이콘
-* https://remove.bg/ko — 배경 제거
-* https://2colors.colorion.co/ — 색 조합
-* https://pixlr.com/kr/editor/ — 온라인 사진 편집기
+* [미리캔버스](https://miricanvas.com/) — Ready to turn your ideas into visuals?
+* [Figma](https://www.figma.com/) — Think bigger. Build faster.
+* [Canva](https://www.canva.com/) — Visual suite for everyone
+* [Excalidraw](https://excalidraw.com/) — Virtual whiteboard for sketching hand-drawn like diagrams
+* [iconmonstr](https://iconmonstr.com/) — Free simple icons for your next project
+* [remove.bg](https://remove.bg/ko) — 이미지 배경 제거, 투명 배경 만들기
+* [2Colors](https://2colors.colorion.co/) — Two color combinations
+* [Pixlr](https://pixlr.com/kr/editor/) — 무료 이미지 편집 온라인 프로그램
 
 ## 오디오·비디오
 
-* https://clovadubbing.naver.com/ — 클로바 더빙
+* [클로바더빙](https://clovadubbing.naver.com/) — 동영상에 보이스를 더하다.
 
 ## 네트워크
 
-* https://enterprise.verizon.com/terms/latency/ — Verizon IP 지연 통계
-* https://whatismyip.com/
-* https://whois.kisa.or.kr/
+* [WhatIsMyIP](https://whatismyip.com/) — What is my IP address?
+* [KISA 후이즈검색](https://whois.kisa.or.kr/) — 한국인터넷진흥원 인터넷주소자원 검색
 
 ## 보안
 
-* https://exploit-db.com/
-* https://hackerone.com/
+* [Exploit Database](https://exploit-db.com/) — OffSec’s Exploit Database Archive
+* [HackerOne](https://hackerone.com/) — The most trusted human challenge platform
 
 ## 클라우드 서버 상태 모니터링
 
-* https://apple.com/support/systemstatus/
-* https://downdetector.com/
-* https://google.com/appsstatus
-* https://status.aws.amazon.com/
-* https://status.cloud.google.com/
+* [Apple System Status](https://apple.com/support/systemstatus/) — Apple system status
+* [Downdetector](https://downdetector.com/) — Real-time problem and outage monitoring
+* [Google Workspace Status](https://google.com/appsstatus) — Google Workspace Status Dashboard
+* [AWS Health Dashboard](https://status.aws.amazon.com/) — View the overall status and health of AWS services
+* [Google Cloud Service Health](https://status.cloud.google.com/) — Service Health
 
 ## 프로그램
 
-* https://alternativeto.net/
-* https://portableapps.com/
-* https://putty.org/
-* http://writemonkey.com/
+* [AlternativeTo](https://alternativeto.net/) — Crowdsourced software recommendations
+* [PortableApps](https://portableapps.com/) — Portable software for USB, portable, and cloud drives
+* [WriteMonkey](http://writemonkey.com/) — Zenware for focused writing
 
 ## 기타
 
-* http://pica-pic.com/ — 레트로 휴대용 게임
-* https://bitly.com/ — 링크 단축
-* https://www.adsoftheworld.com/ — 세계 광고 모음
-* https://padlet.com/ — 협업 보드
-* https://trends.google.co.kr/trends/?geo=KR — Google 트렌드
-* https://sli.do/ — Q&A·투표
-* https://www.scripts.com/
+* [Bitly](https://bitly.com/) — Connections built for what’s next
+* [Ads of the World](https://www.adsoftheworld.com/) — Advertising archive
+* [Padlet](https://padlet.com/) — You can make a Padlet
+* [Google Trends](https://trends.google.co.kr/trends/?geo=KR) — Google 트렌드
+* [Slido](https://sli.do/) — The easiest way to make your meetings interactive
+* [namecheckr](https://namecheckr.com/) — Social and Domain Name Availability Search For Brand Professionals
+* [Scripts.com](https://www.scripts.com/) — Movie scripts and screenplays
+* [혈중 알코올 농도 계산기](http://m.sangdammoa.com/content/calcul_alcohol) — 위드마크 공식 BAC 자동 계산
+* [Typeform](https://www.typeform.com/) — The form that feels like a conversation

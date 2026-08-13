@@ -48,3 +48,22 @@ AI·머신러닝 학습 자료, 강의, 논문 및 가이드 모음.
 * [Brin. The anatomy of a large-scale hypertextual Web search engine](https://snap.stanford.edu/class/cs224w-readings/Brin98Anatomy.pdf)
 * [Koren et al. Matrix Factorization Techniques for Recommender Systems](https://datajobs.com/data-science-repo/Recommender-Systems-%5BNetflix%5D.pdf) — [리뷰 1](https://exmemory.tistory.com/59), [리뷰 2](https://blossominkyung.com/archives/matrix-factorization)
 * [Resnick et al. Recommender Systems](http://www.inf.unibz.it/~ricci/ISR/papers/resnick-varian97.pdf)
+
+## 추가 자료
+
+* [모두를 위한 MLOps](https://mlops-for-all.github.io/)
+* [State of AI Report](https://www.stateof.ai/)
+* [아실로마 AI 원칙 (한글)](https://futureoflife.org/ai-principles-korean/)
+* [쉽게 풀어쓴 딥러닝의 거의 모든 것](http://t-robotics.blogspot.com/2015/05/deep-learning.html)
+* [핸즈온 머신러닝 2판 리뷰](https://brunch.co.kr/@synabreu/74)
+* [AI의 선택은 가치중립적? 팩트체크 (연합뉴스)](https://www.yna.co.kr/view/AKR20201008157000502)
+* https://tylervigen.com/spurious-correlations — 허위 상관관계 모음
+
+## 기사·블로그
+
+* [제프리 힌튼 인터뷰 (2016)](https://news.joins.com/article/20382230)
+* [Essential Cheat Sheets for ML and DL Engineers](https://startupsventurecapital.com/essential-cheat-sheets-for-machine-learning-and-deep-learning-researchers-efb6a8ebd2e5)
+* [Cheat Sheets for AI, Neural Networks, ML, DL & Big Data](https://becominghuman.ai/cheat-sheets-for-ai-neural-networks-machine-learning-deep-learning-big-data-678c51b4b463)
+* [The Data Science Industry: Who Does What](https://www.datacamp.com/community/tutorials/data-science-industry-infographic)
+* [Christopher Olah 블로그](http://colah.github.io/)
+* [Andrej Karpathy](https://karpathy.ai/)
