@@ -1,14 +1,16 @@
 # sites
 
-서비스·플랫폼·도구 사이트 링크 모음입니다.
+서비스·플랫폼·도구 사이트 링크 모음입니다. 파일은 역할, 섹션은 그 안에서 하는 일입니다. 섹션은 중요도·특성 순, 항목은 제목 기준으로 숫자·기호 → 라틴 A–Z → 한글 가나다 순입니다.
 
-| 파일 | 주제 |
+| 파일 | 역할 |
 |------|------|
-| [ai-ml.md](ai-ml.md) | AI·머신러닝 서비스 및 클라우드 ML |
-| [blockchain.md](blockchain.md) | 블록체인·지갑·거래소·NFT·탐색기 |
-| [blogs.md](blogs.md) | 기술·개인·사업자 블로그 |
-| [life.md](life.md) | 쇼핑·여행·커뮤니티·여가 |
-| [platforms.md](platforms.md) | 앱·클라우드·BaaS·게임·그로스·운영 SaaS |
-| [research.md](research.md) | 논문·학술 DB·연구 도구 |
-| [tech.md](tech.md) | 프로그래밍 학습·언어·개발 도구 |
-| [utilities.md](utilities.md) | 온라인 유틸리티·편집·조회 도구 |
+| [ai.md](ai.md) | 생성·모델·게이트웨이 |
+| [blockchain.md](blockchain.md) | 온체인 |
+| [infra.md](infra.md) | 앱을 올린다 |
+| [ops.md](ops.md) | 유저·매출·장애를 운영한다 |
+| [dev.md](dev.md) | 코드를 짜고 배운다 |
+| [tools.md](tools.md) | 붙여넣고 변환·조회한다 |
+| [papers.md](papers.md) | 논문을 찾는다 |
+| [blogs.md](blogs.md) | 블로그를 읽는다 |
+| [life.md](life.md) | 일상을 쓴다 |
+| [hobby.md](hobby.md) | 취미를 한다 |

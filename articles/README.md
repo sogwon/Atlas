@@ -1,15 +1,16 @@
 # articles
 
-아티클·논문·강의·가이드 링크 모음입니다.
+아티클·논문·강의·가이드 링크 모음입니다. 파일은 역할, 섹션은 그 안에서 하는 일입니다.
 
-| 파일 | 주제 |
+| 파일 | 역할 |
 |------|------|
-| [ai-ml.md](ai-ml.md) | AI·머신러닝 학습·강의·논문 |
-| [blockchain.md](blockchain.md) | 블록체인 논문·기술문서·저장소·도서·인물 |
-| [hobby.md](hobby.md) | 취미·여가·문화·맛집·인스타 |
-| [learning.md](learning.md) | 학습 방법·영어 학습 |
-| [org.md](org.md) | 조직·경영·커리어·비즈니스 |
-| [society.md](society.md) | 정치·사회 스크랩 |
-| [platforms.md](platforms.md) | 플랫폼 학습·사례 연구 |
-| [research.md](research.md) | 논문 작성·글쓰기·연구윤리 |
-| [tech.md](tech.md) | 프로그래밍 학습·기술 에세이 |
+| [ai.md](ai.md) | AI를 배운다 |
+| [blockchain.md](blockchain.md) | 온체인을 공부한다 |
+| [infra.md](infra.md) | 올리는 글을 읽는다 |
+| [ops.md](ops.md) | 운영하는 글을 읽는다 |
+| [dev.md](dev.md) | 코드를 배운다 |
+| [research.md](research.md) | 학습·작문을 본다 |
+| [org.md](org.md) | 조직·비즈를 읽는다 |
+| [society.md](society.md) | 정치·사회를 읽는다 |
+| [life.md](life.md) | 일상을 읽는다 |
+| [hobby.md](hobby.md) | 취미를 읽는다 |
