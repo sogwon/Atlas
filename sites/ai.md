@@ -13,7 +13,7 @@
 * [Kimi](https://kimi.com/) — Built for Agentic Coding & Knowledge Work
 * [Meta AI](https://www.meta.ai/) — Meta의 대화형 AI
 * [Mistral Le Chat](https://chat.mistral.ai/) — Le Chat, Mistral AI
-* [Tencent Hunyuan](https://hunyuan.tencent.com/) — 腾讯混元
+* [Tencent Hunyuan](https://hunyuan.tencent.com/) — Tencent's self-developed large language model
 
 ## 모델 API
 
