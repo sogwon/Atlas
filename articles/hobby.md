@@ -11,7 +11,7 @@
 * [꿉당](https://place.map.kakao.com/1407082787) — 잠원
 * [난지당](https://place.map.kakao.com/25978142) — 도곡
 * [대한민국 제과명장 14명 총정리](https://conynbrown.tistory.com/m/213)
-* [뜻한바](http://naver.me/GT7WxB4z) — 최재훈 추천
+* [뜻한바](http://naver.me/GT7WxB4z)
 * [랭돈 · 역삼 냉동삼겹살](https://m.blog.naver.com/PostView.nhn?blogId=sielle83&logNo=221211727993)
 * [러시아케익 · 광희동](https://www.clien.net/service/board/park/15790570)
 * [로바타유리](https://www.instagram.com/explore/tags/%EB%A1%9C%EB%B0%94%ED%83%80%EC%9C%A0%EB%A6%AC/) — 삼성
