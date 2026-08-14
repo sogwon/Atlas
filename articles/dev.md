@@ -74,7 +74,7 @@
 ## 도구
 
 * [GitLab-GitHub Windows 연동](http://webdir.tistory.com/420)
-* [Lapce — 매우 빠른 코드 에디터](https://news.hada.io/topic?id=5651)
+* [Lapce - 매우 빠른 코드 에디터](https://news.hada.io/topic?id=5651)
 * [PDF 번역 프로그램 v1.0](https://www.clien.net/service/board/pds/17089124)
 * [The best note-taking apps](https://www.theverge.com/this-is-my-next/2018/8/31/17630496/best-note-taking-app-google-keep-iawriter-school)
 

@@ -13,4 +13,3 @@
 | [papers.md](papers.md) | 논문을 찾는다 |
 | [blogs.md](blogs.md) | 블로그를 읽는다 |
 | [life.md](life.md) | 일상을 쓴다 |
-| [hobby.md](hobby.md) | 취미를 한다 |

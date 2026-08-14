@@ -26,6 +26,6 @@
 
 ## 분석
 
-* [GA 리마케팅 — 세그먼트 이용](https://support.google.com/analytics/answer/6015314)
-* [GA 리마케팅 — 애드워즈 잠재고객](https://support.google.com/analytics/answer/2611291)
+* [GA 리마케팅 - 세그먼트 이용](https://support.google.com/analytics/answer/6015314)
+* [GA 리마케팅 - 애드워즈 잠재고객](https://support.google.com/analytics/answer/2611291)
 * [토스가 유저의 리텐션을 높이는 법](https://yozm.wishket.com/magazine/detail/1517/)

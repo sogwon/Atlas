@@ -36,7 +36,7 @@ AI를 배우는 글 모음.
 * [Beel et al. Research-Paper Recommender Systems: A Literature Survey](https://docear.org/papers/Research%20Paper%20Recommender%20Systems%20--%20A%20Literature%20Survey%20%28preprint%29.pdf)
 * [Belkin et al. Information filtering and information retrieval](https://dl.acm.org/doi/10.1145/138859.138861)
 * [Brin. The anatomy of a large-scale hypertextual Web search engine](https://snap.stanford.edu/class/cs224w-readings/Brin98Anatomy.pdf)
-* [Koren et al. Matrix Factorization Techniques for Recommender Systems](https://datajobs.com/data-science-repo/Recommender-Systems-%5BNetflix%5D.pdf) — [리뷰 1](https://exmemory.tistory.com/59), [리뷰 2](https://blossominkyung.com/archives/matrix-factorization)
+* [Koren et al. Matrix Factorization Techniques for Recommender Systems](https://datajobs.com/data-science-repo/Recommender-Systems-%5BNetflix%5D.pdf) - [리뷰 1](https://exmemory.tistory.com/59), [리뷰 2](https://blossominkyung.com/archives/matrix-factorization)
 * [Must-read papers on Recommender System](https://github.com/hongleizhang/RSPapers)
 * [Papers you must read, DSBA Lab](https://www.notion.so/c3b3474d18ef4304b23ea360367a5137?v=5d763ad5773f44eb950f49de7d7671bd)
 * [Resnick et al. Recommender Systems](http://www.inf.unibz.it/~ricci/ISR/papers/resnick-varian97.pdf)

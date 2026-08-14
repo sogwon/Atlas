@@ -19,7 +19,7 @@
 
 * [에디슨, 머스크](https://news.hada.io/topic?id=4831)
 * [엔비디아의 ARM 인수 의미](https://m.blog.naver.com/hardark/222055849580)
-* [전략적 변곡점 — 인텔·TSMC](https://news.joins.com/article/24063853)
+* [전략적 변곡점 - 인텔·TSMC](https://news.joins.com/article/24063853)
 * [짐 켈러와 엔비디아의 경쟁](https://brunch.co.kr/@namojo/23)
 
 ## 매니지먼트

@@ -13,7 +13,7 @@
 
 * [AWS 한국어 기술 백서 목록](https://aws.amazon.com/ko/blogs/korea/ko-whitepapers/)
 * [Fault tolerance](https://en.wikipedia.org/wiki/Fault_tolerance)
-* [RFC 1034 — Domain names](http://tools.ietf.org/html/rfc1034)
+* [RFC 1034 - Domain names](http://tools.ietf.org/html/rfc1034)
 
 ## 아키텍처
 
@@ -33,7 +33,7 @@
 ## 엣지
 
 * [동적 콘텐츠 가속을 위한 CDN 기술들](http://www.netmanias.com/ko/?m=view&id=cshare&no=5679)
-* [세덱시스 — 멀티리전 로드밸런싱](http://www.inews24.com/view/710552)
+* [세덱시스 - 멀티리전 로드밸런싱](http://www.inews24.com/view/710552)
 
 ## 인증
 
