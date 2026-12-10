@@ -51,8 +51,10 @@
 
 * [Genspark](https://www.genspark.ai/) - From a question to a live dashboard in seconds
 * [Manus](https://manus.im/) - Hands On AI
+* [Microsoft 365 Copilot](https://www.microsoft.com/ko-kr/microsoft-365/copilot) - Microsoft 365 앱과 조직 데이터 위에서 동작하는 업무용 AI
 * [Microsoft Copilot](https://copilot.microsoft.com/) - Your AI companion
 * [Perplexity](https://www.perplexity.ai/) - Where knowledge begins
+* [wrtn](https://wrtn.ai/) - 모두를 위한 AI 포털
 
 ## 코딩
 
@@ -63,6 +65,7 @@
 * [Google Antigravity](https://antigravity.google/) - Experience liftoff with the next-gen agent platform
 * [Replit](https://replit.com/) - Build software with AI
 * [Tabnine](https://www.tabnine.com/) - AI code assistant that you can trust
+* [Vooster](https://vooster.ai/) - The PM Agent for AI Coding
 
 ## 프레임워크
 
@@ -82,6 +85,7 @@
 * [Magnific](https://www.magnific.com/kr) - The magic of Magnific
 * [Midjourney](https://www.midjourney.com/) - Imagine
 * [NAVER CLOVA Dubbing](https://clovadubbing.naver.com/) - 동영상에 보이스를 더하다.
+* [Rosebud AI](https://rosebud.ai/) - Create games with AI
 * [Runway](https://runwayml.com/) - Tools for human imagination
 * [Suno](https://suno.com/) - Make any song you can imagine
 * [UModeler PicoBerry](https://picoberry.ai/) - AI 3D Workspace for Games, VR, and Beyond
@@ -95,6 +99,11 @@
 * [Otter](https://otter.ai/) - Your AI notetaker is now also your Conversational Knowledge Engine
 * [Tiro](https://tiro.ooo/) - Perfectly crafted meeting notes - beyond language barriers
 
+## 프레젠테이션
+
+* [Gamma](https://gamma.app/) - A new medium for presenting ideas
+* [SlidesAI](https://www.slidesai.io/) - Turn Text, Docs & Prompts into Presentations in Seconds
+
 ## 연구소
 
 * [Allen Institute for AI](https://allenai.org/) - Breakthrough AI to solve the world's biggest problems
@@ -106,6 +115,7 @@
 
 * [Hugging Face](https://huggingface.co/) - The AI community building the future
 * [Kaggle](https://www.kaggle.com/) - Your machine learning and data science community
+* [There's An AI For That](https://theresanaiforthat.com/) - The largest AI database
 
 ## 칩 제조사
 
