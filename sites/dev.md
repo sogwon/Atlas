@@ -75,6 +75,7 @@
 * [Trac](https://trac.edgewall.org/) - Integrated SCM and project management
 * [Visual Studio Code](https://code.visualstudio.com/) - Code Editing. Redefined.
 * [Zhorn Software](https://www.zhornsoftware.co.uk/) - Stickies and Windows utilities
+* [Shotluma](https://shotluma.com/) - AI 기반 앱스토어 스크린샷 제작 및 편집 도구, 무료 오픈소스
 
 ## 보안
 
