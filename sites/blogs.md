@@ -69,4 +69,9 @@
 
 ## 개인 홈페이지
 
+* [Chris Lattner](https://nondot.org/sabre/) — LLVM·Clang·MLIR·Swift 공동 창시자
 * [GenoGlobe](https://www.genoglobe.com/) — Learning from Life
+* [Guido van Rossum](https://gvanrossum.github.io/) — Python 창시자
+* [James Gosling](https://nighthacks.com/) — Java 창시자·수석 설계자
+* [Rasmus Lerdorf](https://lerdorf.com/) — PHP 공동 저자
+* [Trey Ratcliff](https://www.treyratcliff.com/) — 여행·HDR 사진가

@@ -36,6 +36,10 @@
 * [The Harvesters](https://artsandculture.google.com/asset/the-harvesters-pieter-bruegel-the-elder/PAH1oMZ5dGBkxg)
 * [스페인 강에 떠오른 얼굴 예술작품](http://news.kmib.co.kr/article/view.asp?arcid=0016325446&code=61131611&sid1=int)
 
+## 예술·음악 영상
+
+* [John Berger, Ways of Seeing · Episode 1](https://www.youtube.com/watch?v=0pDE4VX_9Kk)
+
 ## 유머
 
 * [같은 날 같은 곳 다른 기사](http://m.todayhumor.co.kr/view.php?table=bestofbest&no=435686&page=1)
