@@ -34,7 +34,7 @@
 
 ## 게임 SDK
 
-* [Gamebase](https://www.toast.com/kr/service/game/gamebase) - NHN 게임 플랫폼
+* [Gamebase](https://www.nhncloud.com/kr/service/game/gamebase) - NHN 게임 플랫폼
 * [Gamepot](https://www.ncloud.com/product/game/gamepot) - NCloud 게임 통합 매니지먼트
 * [PlayNANOO](https://playnanoo.com/) - Publish your game/app globally now
 * [뒤끝](https://thebackend.io/) - 게임 서버 SaaS

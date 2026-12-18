@@ -13,7 +13,7 @@
 * [Moonshot Kimi](https://kimi.com/) - Built for Agentic Coding & Knowledge Work
 * [OpenAI ChatGPT](https://chatgpt.com/) - What’s on the agenda today?
 * [Tencent Hunyuan](https://hunyuan.tencent.com/) - Tencent's self-developed large language model
-* [xAI Grok](https://grok.x.ai/) - Understand the universe
+* [xAI Grok](https://grok.com/) - Understand the universe
 * [Zhipu GLM](https://z.ai/) - Advanced AI Chatbot & Agent powered by GLM-5.2
 
 ## 모델 API
@@ -26,7 +26,6 @@
 * [Mistral Console](https://console.mistral.ai/) - La Plateforme
 * [Moonshot Kimi](https://platform.moonshot.ai/) - Build with Kimi API
 * [OpenAI Platform](https://platform.openai.com/) - Build on the OpenAI API Platform
-* [Tencent Hunyuan](https://www.tencentcloud.com/products/hunyuan) - Tencent Hunyuan large language model
 * [xAI API](https://console.x.ai/) - Grok API
 * [Zhipu GLM](https://z.ai/model-api) - Z.AI Open Platform
 
@@ -64,14 +63,13 @@
 * [GitHub Copilot](https://github.com/features/copilot) - The AI-powered developer platform
 * [Google Antigravity](https://antigravity.google/) - Experience liftoff with the next-gen agent platform
 * [Replit](https://replit.com/) - Build software with AI
-* [Tabnine](https://www.tabnine.com/) - AI code assistant that you can trust
 * [Vooster](https://vooster.ai/) - The PM Agent for AI Coding
 
 ## 프레임워크
 
 * [CrewAI](https://www.crewai.com/) - The Enterprise Agent Build & Runtime for the work your business runs on
 * [LangChain](https://www.langchain.com/) - Observe, Evaluate, and Deploy Reliable AI Agents
-* [LlamaIndex](https://www.llamaindex.ai/llamaindex/) - The developer-trusted framework for building context-aware AI agents
+* [LlamaIndex](https://www.llamaindex.ai/) - Turn documents into AI-ready context
 
 ## 미디어
 
@@ -94,9 +92,9 @@
 ## 요약·회의
 
 * [Google Gemini Notebook](https://notebook.google.com/) - Understand Anything
-* [LilysAI](https://lilys.ai/) - 영상과 문서를 노트로
 * [NAVER CLOVA Note](https://clovanote.naver.com/) - 음성 그 이상의 기록
 * [Otter](https://otter.ai/) - Your AI notetaker is now also your Conversational Knowledge Engine
+* [Readray](https://readray.ai/) - AI Summaries for YouTube, PDF & Web
 * [Tiro](https://tiro.ooo/) - Perfectly crafted meeting notes - beyond language barriers
 
 ## 프레젠테이션

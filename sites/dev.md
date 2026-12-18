@@ -26,7 +26,6 @@
 * [SharedIT](https://www.sharedit.co.kr/) - IT 전문가 커뮤니티
 * [Stack Overflow](https://stackoverflow.com/) - Where developers learn, share, & build careers
 * [데이터베이스 사랑넷](http://database.sarang.net/) - 데이터베이스를 사랑하는 사람들의 모임
-* [리눅스랩](http://www.linuxlab.co.kr/) - LinuxLab
 * [커피닉스](http://coffeenix.net/) - 시스템 엔지니어의 쉼터
 
 ## 언어
@@ -50,13 +49,10 @@
 * [Aqua Data Studio](https://aquafold.com/) - Database IDE
 * [Astah](http://astah.net/) - Powering Engineering Excellence with Astah
 * [BlueB](http://www.blueb.co.kr/) - BlueB Insight
-* [CentOS](https://centos.org/) - The CentOS Project
-* [CKEditor 4](https://ckeditor.com/ckeditor-4/) - Keep CKEditor 4 safe and secure
 * [Code Sector](https://www.codesector.com/) - TeraCopy and other Windows utilities
 * [ComponentSource](https://www.componentsource.com/ko) - 소프트웨어 컴포넌트 마켓플레이스
 * [DbVisualizer](https://dbvis.com/) - The database client with the highest user satisfaction
 * [Docker](https://www.docker.com/) - Develop faster. Run anywhere.
-* [dTree](https://destroydrop.com/javascripts/tree/) - dTree is a free JavaScript tree menu.
 * [Eclipse Foundation](http://eclipse.org/) - Global community, European foundation
 * [GitHub](https://github.com/) - Let’s build from here
 * [Google Colab](https://colab.research.google.com/) - Write and execute Python in your browser

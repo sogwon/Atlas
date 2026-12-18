@@ -11,6 +11,3 @@
 | [dev.md](dev.md) | 코드를 배운다 |
 | [research.md](research.md) | 학습·작문을 본다 |
 | [org.md](org.md) | 조직·비즈를 읽는다 |
-| [society.md](society.md) | 정치·사회를 읽는다 |
-| [life.md](life.md) | 일상을 읽는다 |
-| [hobby.md](hobby.md) | 취미를 읽는다 |

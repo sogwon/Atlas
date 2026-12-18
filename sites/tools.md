@@ -24,7 +24,6 @@
 * [Excalidraw](https://excalidraw.com/) - Virtual whiteboard for sketching hand-drawn like diagrams
 * [iconmonstr](https://iconmonstr.com/) - Free simple icons for your next project
 * [Pixlr](https://pixlr.com/) - Free AI Photo Editor & Image Generator
-* [remove.bg](https://www.remove.bg/) - Remove Image Background 100% Automatically and Free
 
 ## 조회
 
@@ -50,3 +49,7 @@
 
 * [Have I Been Pwned](https://haveibeenpwned.com/) - Check if your email address has been exposed in a data breach
 * [VirusTotal](https://www.virustotal.com/) - Analyse suspicious files, domains, IPs and URLs to detect malware
+
+## 통신
+
+* [Globfone](https://globfone.com/) - Welcome to the New Globfone

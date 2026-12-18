@@ -1,4 +1,4 @@
-# 생활
+# 생활 사이트
 
 일상 사이트 모음.
 
@@ -6,7 +6,6 @@
 
 * [THE DIY](http://www.thediy.co.kr/) — 목재 재단, 가구 반제품, 철물, 페인트, 공구 등 DIY 재료
 * [디바이스마트](http://www.devicemart.co.kr/) — 전자부품, 아두이노, 라즈베리파이, 공구 및 로봇
-* [마리오아울렛 식당가](http://www.mariooutlet.co.kr/Store/Food) — 유명 브랜드 모두 모여 있는 그곳!
 * [바인딩몰](http://www.bindingmall.com/front/php/category.php?cate_no=35) — 제본 재료 전문몰
 * [반쪽이](http://www.banzzogi.net/) — 반쪽이와 함께 뚝딱뚝딱 DIY
 * [에르고바디](https://ergobody.co.kr/) — 끊임없는 인체공학 연구로 더 바른 내일을 위한 라이프스타일 솔루션
@@ -55,15 +54,19 @@
 * [국립현대미술관](https://www.mmca.go.kr/) — 과천·서울·덕수궁·청주 · MMCA
 * [예술의전당](https://www.sac.or.kr/) — 서울 · 공연·전시 복합 예술기관
 
-# 게임
+## 게임
 
 * [EYEZMAZE](https://www.eyezmaze.com/) — GROW series games
 * [Skillz](https://www.skillz.com/) — The home of competition
 
-# 주조 회사
+## 주조 회사
 
 * [Tim Adams Wines](https://www.timadamswines.com.au/) — Clare Valley
 
-# 영상
+## 영상
 
 * [土豆](https://www.tudou.com/) — 召唤全球优秀短视频
+
+## 비즈니스
+
+* [SellerX](https://elevatebrands.com/) — Brands today. Icons tomorrow.

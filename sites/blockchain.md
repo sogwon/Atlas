@@ -16,7 +16,7 @@
 
 ## 지갑
 
-* [Coinbase Wallet](https://www.coinbase.com/wallet) - Your key to the world of crypto
+* [Coinbase Wallet](https://base.app/) - Built To Trade
 * [Ledger](https://www.ledger.com/) - The most trusted hardware wallet
 * [MetaMask](https://metamask.io/) - A crypto wallet & gateway to blockchain apps
 * [Phantom](https://phantom.app/) - The friendly crypto wallet
@@ -31,7 +31,7 @@
 * [Bithumb](https://www.bithumb.com/) - 디지털 자산 거래소 빗썸
 * [Coinbase](https://www.coinbase.com/) - The easiest place to buy and sell cryptocurrency
 * [Coinone](https://coinone.co.kr/) - 코인원
-* [Korbit](https://www.korbit.co.kr/) - 대한민국 최초 가상자산 거래소
+* [Digital X](https://digitalx.miraeasset.com/) - 대한민국 최초 가상자산 거래소
 * [Kraken](https://www.kraken.com/) - Crypto trading for everyone
 * [OKX](https://www.okx.com/) - Buy Bitcoin and cryptos with confidence
 * [Upbit](https://www.upbit.com/) - 가장 신뢰받는 디지털 자산 거래소
@@ -55,10 +55,6 @@
 * [ThetaDrop](https://thetadrop.com/) - NFT marketplace by Theta Network
 * [Upbit NFT](https://www.upbit.com/nft) - NFT 거래도 업비트에서
 
-## 퍼블리싱
-
-* [Mirror](https://mirror.xyz/) - Onchain publishing
-
 ## 게임
 
 * [PlayDapp](https://playdapp.io/) - Web3-based service that everyone can enjoy
@@ -67,11 +63,10 @@
 ## 개발 인프라
 
 * [Alchemy](https://www.alchemy.com/) - The complete web3 development platform
-* [BLOCKSDK](https://blocksdk.com/) - 개발 솔루션 & 템플릿 마켓플레이스
 * [Chainlink](https://chain.link/) - The industry-standard Web3 services platform
 * [Foundry](https://foundry.sh/) - Blazing fast, portable and modular toolkit for Ethereum application development
 * [Hardhat](https://hardhat.org/) - Ethereum development environment for professionals
-* [Hexlant](https://www.hexlant.com/) - Unlock Your Blockchain Journey!
+* [Hecto Walletone](https://hectowalletone.co.kr/) - Build Blockchain Security Environment in just few days
 * [Infura](https://www.infura.io/) - Web3 development platform
 * [LF Decentralized Trust](https://www.lfdecentralizedtrust.org/) - The open source foundation for decentralized technologies
 * [Nodit](https://nodit.io/) - Enterprise-grade Web3 infrastructure platform across 50+ chains

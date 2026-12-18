@@ -5,8 +5,6 @@
 ## 강의
 
 * [15 Sorting Algorithms in 6 Minutes](https://www.youtube.com/watch?v=kPRA0W1kECg)
-* [AWS CodeWhisperer Workshop](https://catalog.us-east-1.prod.workshops.aws/workshops/a33a5d69-1417-4d5f-acc9-ae5c7fba665b/en-US)
-* [AWS CodeWhisperer YouTube 실습](https://www.youtube.com/watch?v=8vkHLnhIFGA)
 * [Learn Git](https://www.codecademy.com/learn/learn-git)
 * [Tableau 무료 교육 동영상](https://www.tableau.com/ko-kr/learn/training/20211)
 * [언리얼엔진 처음 배우는 방법](https://www.clien.net/service/board/lecture/16293963)
@@ -42,17 +40,9 @@
 * [UI에서 흔한 실수들](https://medium.com/@FlowMapp/bad-bad-ui-10-common-mistakes-in-user-interfaces-ac89767ac43d)
 * [Useful HTML Meta Tags](http://www.i18nguy.com/markup/metatags.html)
 
-## 모바일
-
-* [Android 코드로 화면 캡처](https://sailerya.tistory.com/7)
-* [iOS view를 이미지로 저장](https://blesseddeveloper.tistory.com/m/13)
-
 ## 데이터
 
-* [CSV 읽기](https://gaiag.tistory.com/50)
-* [GeoIP CSV로 국가별 접속자 구분](https://blog.daum.net/lexerj/18126205)
 * [MySQL 한글 캐릭터셋 설정](https://serpiko.tistory.com/m/442)
-* [pandas append & concat](https://stml.tistory.com/18)
 * [초보를 위한 MySQL my.cnf 설정](https://extrememanual.net/10)
 * [트위터의 MySQL 저장 구조](https://charsyam.wordpress.com/2011/12/21/)
 
@@ -75,10 +65,7 @@
 
 * [GitLab-GitHub Windows 연동](http://webdir.tistory.com/420)
 * [Lapce - 매우 빠른 코드 에디터](https://news.hada.io/topic?id=5651)
-* [PDF 번역 프로그램 v1.0](https://www.clien.net/service/board/pds/17089124)
-* [The best note-taking apps](https://www.theverge.com/this-is-my-next/2018/8/31/17630496/best-note-taking-app-google-keep-iawriter-school)
 
 ## 문화
 
 * [10배 뛰어난 개발자 되기](https://muchtrans.com/translations/10xdeveloper.ko.html)
-* [개발자로서 몰라도 되지만 알아야 하는 것들](http://theonion.egloos.com/m/5866178)

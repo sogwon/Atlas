@@ -17,10 +17,6 @@
 
 * [석계역 한입 삼겹살 도시락](https://youtube.com/shorts/VrpoTGvE0CU?feature=share)
 
-## 골프
-
-* [거리에 맞게 골라쓰는 아이언](http://m.enuri.com/knowcom/detail.jsp?kbno=20280)
-
 ## 골프 영상
 
 * [솔직히 골프스윙은 이것만 따라해도 됨](https://youtube.com/shorts/2wdLfQNDigw)
@@ -56,5 +52,4 @@
 
 * [대통령 전용기 기자 간담회 비교](https://www.youtube.com/watch?v=hZPyoV3EAOA)
 * [새하얀 모니터와 종이](https://x.com/mohaniiiiii/status/1936657739532701757)
-* [신림동 수영 선수](https://x.com/day_off_daying/status/1556664025244921858)
 * [기습공격냥](http://m.todayhumor.co.kr/view.php?table=humorbest&no=1644106&page=1)

@@ -6,8 +6,6 @@
 
 * ['미디에이션 레이어'란 무엇인가](https://www.mobiinside.co.kr/2018/11/30/applovin-mediation/)
 * [iOS 14.5 이후 상위 SDK](https://www.appannie.com/kr/insights/mobile-strategy/what-are-the-top-sdks-since-the-ios-14-5-release/)
-* [전세계 온라인 게임 현황 2020](https://limelightkr.co.kr/%EC%A0%84%EC%84%B8%EA%B3%84-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EA%B2%8C%EC%9E%84-%ED%98%84%ED%99%A9-2020/)
-* [트래킹과 타게팅의 종말 이후 디지털 마케팅](http://www.openads.co.kr/content/contentDetail?contsId=6954)
 
 ## 어트리뷰션
 
@@ -26,6 +24,4 @@
 
 ## 분석
 
-* [GA 리마케팅 - 세그먼트 이용](https://support.google.com/analytics/answer/6015314)
-* [GA 리마케팅 - 애드워즈 잠재고객](https://support.google.com/analytics/answer/2611291)
 * [토스가 유저의 리텐션을 높이는 법](https://yozm.wishket.com/magazine/detail/1517/)

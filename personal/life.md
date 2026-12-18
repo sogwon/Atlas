@@ -4,7 +4,7 @@
 
 ## 금융
 
-* [ETF 수수료 0.001% 시대](https://news.joins.com/article/23983801)
+* [ETF 수수료 0.001% 시대](https://www.joongang.co.kr/article/23983801)
 * [ETF 수수료 2021년판](https://gongdoo.tistory.com/584)
 * [ETF 수수료 총정리](https://gongdoo.tistory.com/555)
 * [TIGER 미국채10년선물](https://webruden.tistory.com/250)

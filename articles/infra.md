@@ -5,7 +5,6 @@
 ## 강의
 
 * [AWS Cloud Practitioner Essentials](https://aws.amazon.com/ko/training/course-descriptions/cloud-practitioner-essentials/)
-* [Games on AWS 온디맨드 자료](https://kr-resources.awscloud.com/gametech-ondemand)
 * [Modernize your gaming applications for scale and player engagement](https://www.youtube.com/watch?v=RTrgj8GIv9E)
 * [NDC 2016 강연 자료 모음](https://docs.google.com/spreadsheets/d/1OHmrl44-e8rLgFvfOi8aadMMYZvA9VriciFgmRMRjKE/edit)
 
@@ -17,7 +16,6 @@
 
 ## 아키텍처
 
-* [2012년 분야별 최고의 오픈소스 소프트웨어 124선](http://www.itworld.co.kr/news/78082?page=0%2c2)
 * [스타트업에서의 아키텍처에 대한 고민](https://brunch.co.kr/@matthew-chang/13)
 
 ## 게임 서버
@@ -37,6 +35,5 @@
 
 ## 인증
 
-* [Naver 프라이버시 센터 GDPR](https://privacy.naver.com/gdpr/understand?menu=gdpr_understand)
 * [OpenLDAP를 활용한 중앙 인증](http://wiki.gentoo.org/wiki/Centralized_authentication_using_OpenLDAP/ko)
 * [SAML을 이용한 SSO 구현](http://blog.naver.com/mirnae/100050461341)

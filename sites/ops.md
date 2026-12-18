@@ -31,16 +31,11 @@
 * [Stripe](https://stripe.com/) - Financial infrastructure to grow your revenue
 * [Xsolla Mall](https://x.la/) - A global marketplace for in-game currencies and content
 
-## 커머스
-
-* [SellerX](https://elevatebrands.com/) - Brands today. Icons tomorrow.
-
 ## 메시징
 
 * [Bird](https://www.messagebird.com/) - Communications infrastructure your AI agents operate
 * [Braze](https://braze.com/) - Rewrite the rules of customer engagement with AI
 * [FlareLane](https://www.flarelane.com/) - Turn messages into revenue.
-* [Globfone](https://globfone.com/) - Welcome to the New Globfone
 * [HelloInbox](https://www.helloinbox.email/) - AI Deliverability Stack Built for Serious Senders
 * [Infobip](https://www.infobip.com/) - Build meaningful customer relationships across any communication channel
 * [Plivo](https://plivo.com/) - Build human-like voice AI agents
@@ -50,7 +45,6 @@
 * [Twilio](https://www.twilio.com/) - Customer engagement platform
 * [그루비](https://groobee.net/) - 고객 개인화 여정에 필요한 모든 기능
 * [아이모션](http://www.imoxion.co.kr/) - AI 웹메일 솔루션
-* [오즈메일러](https://secure.ozmailer.com/) - 이메일도 문자도, 15분이면 끝.
 
 ## 채팅
 
@@ -97,7 +91,10 @@
 
 * [Amplitude](https://amplitude.com/) - A new era for product teams
 * [Mixpanel](https://mixpanel.com/) - Product Intelligence Platform for the AI Era
-* [Pathmatics](https://www.pathmatics.com/) - Digital Ad Intelligence
+* [Pathmatics](https://sensortower.com/product/digital-advertising/pathmatics) - Digital Ad Intelligence
 * [Twilio Segment](https://segment.com/) - Collect, unify, and enrich customer data
 * [UserInput CRO Checklist](https://userinput.io/checklist/) - CRO Checklist
+
+## 재무
+
 * [Workiva](https://www.workiva.com/) - Trust your data.

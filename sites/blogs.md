@@ -20,7 +20,6 @@
 * [X Developer Platform Blog](https://blog.twitter.com/developer/) — Build on X
 * [X Engineering](https://blog.twitter.com/engineering/) — Engineering at X
 * [당근마켓 기술 블로그](https://medium.com/daangn) — 당근마켓 팀의 개발 이야기
-* [드림셀파 논문컨설팅](https://blog.naver.com/moses3650) — 논문컨설팅 공식블로그
 * [뱅크샐러드 기술 블로그](https://blog.banksalad.com/tech/) — 뱅크샐러드 공식 블로그
 * [우아한형제들 기술 블로그](https://woowabros.github.io/) — Food Tech를 선도하는 우아한형제들 기술조직의 성장 일기
 * [지그재그 브런치](https://brunch.co.kr/@zigzag) — 지그재그 팀 이야기
@@ -30,7 +29,6 @@
 
 * [All of Software](http://allofsoftware.net/) — 전규현의 소프트웨어 공학 블로그
 * [Andrej Karpathy](https://karpathy.ai/) — Andrej Karpathy
-* [Blue Workshop](https://blueworkshop.com/) — Blue Workshop
 * [colah's blog](http://colah.github.io/) — Christopher Olah
 * [Databaser](http://databaser.net/) — 이재학의 데이터베이스 이야기
 * [esthomas](https://blog.naver.com/esthomas/) — 네이버 블로그
@@ -54,7 +52,6 @@
 * [덕의 기술](https://lovesera.tistory.com/) — 정진호, ART of VIRTUE
 * [르세상스 엔지니어 & 창업가](https://minslovey.tistory.com/) — 엔지니어와 창업가의 기록
 * [미닉스의 작은 이야기들](https://minix.tistory.com/) — 인간은 어떻게 진보할 수 있는가?
-* [박상민](https://sangminpark.blog/) — 코딩 인터뷰와 개발 이야기
 * [수련과수원x복면사과컴퍼니](https://blog.naver.com/bmwadog/) — 네이버 블로그
 * [슬기로운 자본주의 생활법](https://happy-life88.tistory.com/) — 험난한 자본주의 세상에서 살아남기 위한 생존방법
 * [시골청년의 엔지니어이야기](https://xinet.kr/) — 진반장

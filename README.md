@@ -1,6 +1,6 @@
 # Atlas
 
-A curated collection of IT links and resources I've personally found helpful over time.
+A curated collection of IT links and resources I've personally found helpful over time. Non-IT links are kept separately in `personal/`.
 
 ## Structure
 
@@ -8,6 +8,7 @@ A curated collection of IT links and resources I've personally found helpful ove
 |------|------|
 | [sites/](sites/) | Bookmarks for services, platforms, and tools |
 | [articles/](articles/) | Links to articles, papers, and learning materials |
+| [personal/](personal/) | Non-IT links: everyday sites, hobbies, and social issues |
 
 The `README.md` in each folder lists the topic of each file.
 

@@ -5,21 +5,16 @@
 ## 비즈니스
 
 * [AI 전환, 생존을 넘어 재탄생으로](https://brunch.co.kr/@cogsci/102)
-* [D8에서 스티브 잡스가 한 이야기들](http://kkendd.egloos.com/2615917)
 * [David Pogue: Simplicity sells](https://www.ted.com/talks/david_pogue_simplicity_sells/transcript)
-* [Dropbox 초기 사업계획서 번역본](https://mywho.tistory.com/134)
 * [Netflix의 실험과 포기](https://brunch.co.kr/@83afcdd3966a458/49)
 * [강신철TV. 경영학 한 시간 만에 둘러보기](https://www.youtube.com/watch?v=-1sgf7nh-nE)
 * [노정석, 사업은 이렇게 하는 겁니다](https://youtu.be/gW6WTuaKp6g)
-* [매킨지의 문제점 해결 방식](http://www.emh.co.kr/xhtml/mckinsey_way.html)
-* [매킨토시 파일 정리법, '임원직으로의 업그레이드' 이력서 수정 사례](http://www.ciokorea.com/news/15158)
-* [밸브 수평 관리 구조의 함정](http://sunbkim.tistory.com/m/151)
 
 ## 기술산업
 
 * [에디슨, 머스크](https://news.hada.io/topic?id=4831)
 * [엔비디아의 ARM 인수 의미](https://m.blog.naver.com/hardark/222055849580)
-* [전략적 변곡점 - 인텔·TSMC](https://news.joins.com/article/24063853)
+* [전략적 변곡점 - 인텔·TSMC](https://www.joongang.co.kr/article/24063853)
 * [짐 켈러와 엔비디아의 경쟁](https://brunch.co.kr/@namojo/23)
 
 ## 매니지먼트
@@ -28,17 +23,14 @@
 * [5~15명 공동목표·공동책임](https://dbr.donga.com/article/view/1203/article_no/3344)
 * [CEO를 감동시키는 문서작성의 비밀](https://play.google.com/store/books/details?id=HGqxAwAAQBAJ)
 * [CTO는 어떻게 뽑을까](https://lqez.dev/blog/how-to-hire-cto.html)
-* [IBM 소셜미디어 가이드라인](http://twitcamp.tistory.com/25)
 * [PM에게 유용한 업무용 툴 Best 10](https://medium.com/@JANDI/pm-product-manager-%EC%97%90%EA%B2%8C-%EC%9C%A0%EC%9A%A9%ED%95%9C-%EC%97%85%EC%AC%B4%EC%9A%A9-%ED%88%B4-best-10-727390427ce3)
 * [관료주의 넘어서기](https://dbr.donga.com/article/view/1203/article_no/3343)
-* [구글은 관리자 없애는 실험을 했었다](https://headnheart.tistory.com/18)
 * [구글의 '아리스토텔레스 프로젝트'](https://brunch.co.kr/@vytlgud/141)
 * [그룹 안정감과 협업](https://blog.naver.com/PostView.nhn?blogId=businessinsight&logNo=221583988104)
 * [글로벌 기업들이 인사고과 평가 제도를 없애는 트렌드](https://www.joongang.co.kr/article/19255351)
 * [꼰대가 되지 않기 위한 방법](https://community.rememberapp.co.kr/post/28913)
 * [나는 형편없는 매니저였다, 3번이나](https://index.medium.com/i-was-a-terrible-manager-not-1-not-2-but-3-times-936cd9dbf59f)
 * [내부회계관리제도 주요 용어 정리](https://ong75.tistory.com/58)
-* [로이터통신 소셜미디어 가이드라인](http://twitcamp.tistory.com/24)
 * [맥 전문가들은 파일을 어떻게 정리하는가?](http://macnews.tistory.com/1879)
 * [무라, 무리, 무다](https://brunch.co.kr/@sellsecret/763)
 * [미드필더로서의 팀장 리더십](https://dbr.donga.com/article/view/1306/article_no/359)
@@ -55,7 +47,6 @@
 * [자율과 협력의 수평구조](https://dbr.donga.com/article/view/1101/article_no/3337)
 * [존중받고 싶다면 해야 할 9가지](https://medium.com/@drroopleen/9-things-you-must-do-if-you-want-to-be-respected-caa71e304581)
 * [좋은 보스가 사용하는 트릭들](https://news.hada.io/topic?id=6556)
-* [직무분석 이해하기](https://jobanalyst.blogspot.com/2017/02/tool.html)
 * [직장생활 어떻게 할 것인가](https://brunch.co.kr/brunchbook/hkhk22041)
 * [챔피언 중심 업무분장](https://blog.naver.com/PostView.nhn?blogId=businessinsight&logNo=221549304033)
 * [혁신의 역설](https://blog.naver.com/PostView.nhn?blogId=businessinsight&logNo=221611166270)

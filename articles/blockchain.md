@@ -4,7 +4,6 @@
 
 ## 논문
 
-* [David Chaum, 1982. Blind Signatures for Untraceable Payments](http://blog.koehntopp.de/uploads/Chaum.BlindSigForPayment.1982.PDF)
 * [Nick Szabo, 2005. Bit Gold](https://unenumerated.blogspot.com/2005/12/bit-gold.html)
 * [Satoshi Nakamoto, 2008. Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf)
 * [Wei Dai, 1998. b-money](https://weidai.com/bmoney.txt)
@@ -13,7 +12,7 @@
 
 * [Bitcoin Developer Guide](https://developer.bitcoin.org/devguide/)
 * [original-bitcoin](https://github.com/trottier/original-bitcoin)
-* [Solidity Docs](https://docs.soliditylang.org/en/v0.8.7/)
+* [Solidity Docs](https://docs.soliditylang.org/en/latest/)
 * [이더리움 풀스택](https://github.com/bjpublic/ethereumfullstack)
 
 ## DAO
